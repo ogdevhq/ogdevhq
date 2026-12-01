@@ -1,4 +1,4 @@
-# Dan O.
+# Daniel Oliveros
 
 Software Engineer II working with TypeScript, Node.js, and Python.
 
